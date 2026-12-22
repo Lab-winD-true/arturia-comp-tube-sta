@@ -62,3 +62,4 @@ Set the sidechain high pass filter to around 100 Hz on day one. Most beginners l
 Arturia Comp Tube Sta is a product of Arturia. All trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia. Behavior may differ between plugin versions.
 
 <!-- m:f9cd36d07b -->
+
